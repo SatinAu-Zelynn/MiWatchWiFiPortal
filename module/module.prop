@@ -1,0 +1,6 @@
+id=MiWatchWiFiPortal
+name=MiWatchWiFiPortal
+version=0.0.1
+versionCode=1
+author=SatinAu
+description=为小米手表 6 提供 Portal 认证 WiFi 支持：解除系统自动断开限制（captive_portal_mode=1），探测登录页并跳转三星浏览器或默认浏览器。

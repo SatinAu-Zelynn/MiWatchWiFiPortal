@@ -1,0 +1,18 @@
+# Signing keys
+*.jks
+*.keystore
+
+# Build artifacts & releases
+build/
+releases/
+module/apk/*.apk
+*.idsig
+
+# Logs & OS/IDE files
+*.log
+.vscode/
+.idea/
+*.iml
+Thumbs.db
+desktop.ini
+.DS_Store
